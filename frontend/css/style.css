@@ -1,0 +1,169 @@
+
+/* Basic Page Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f5f8;
+    color: #172b4d;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: white;
+    padding: 20px 50px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+nav h2 {
+    color: #172b4d;
+}
+
+nav p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Main Container */
+.main-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px 8%;
+    gap: 50px;
+    min-height: 80vh;
+}
+
+/* Introduction Section */
+.intro-section {
+    width: 50%;
+}
+
+.intro-section h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.intro-section p {
+    font-size: 17px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.intro-section h3 {
+    margin-bottom: 15px;
+}
+
+.intro-section ul {
+    padding-left: 20px;
+    line-height: 2;
+    color: #555;
+}
+
+/* Authentication Section */
+.auth-section {
+    background-color: white;
+    width: 420px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Login and Signup Tabs */
+.auth-tabs {
+    display: flex;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #ddd;
+}
+
+.auth-tabs button {
+    width: 50%;
+    background-color: white;
+    color: #172b4d;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.auth-tabs button:hover {
+    color: #315b91;
+}
+
+/* Form Headings */
+.auth-section h2 {
+    margin-bottom: 8px;
+}
+
+.auth-section p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+/* Form Labels */
+form label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Input Fields */
+form input,
+form select {
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 17px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Checkboxes */
+form input[type="checkbox"] {
+    width: auto;
+    margin-right: 7px;
+}
+
+form div {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+form div label {
+    margin: 0;
+    font-weight: normal;
+}
+
+/* Form Buttons */
+form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #172b4d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #294b78;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+    font-size: 13px;
+}

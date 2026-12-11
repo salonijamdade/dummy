@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DRISHTI - Login & Signup</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h2>DRISHTI</h2>
+        <p>Digital Regulatory Intelligence System</p>
+    </nav>
+
+    <!-- Main Section -->
+    <div class="main-container">
+
+        <!-- Left Section -->
+        <div class="intro-section">
+            <h1>Welcome to DRISHTI</h1>
+
+            <p>
+                Simplifying compliance through intelligent
+                insights and structured analysis.
+            </p>
+
+            <h3>What you can do with DRISHTI</h3>
+
+            <ul>
+                <li>Analyse policy documents</li>
+                <li>Identify compliance gaps</li>
+                <li>Understand feature impacts</li>
+                <li>Generate structured reports</li>
+            </ul>
+        </div>
+
+        <!-- Right Section -->
+        <div class="auth-section">
+
+            <div class="auth-tabs">
+                <button id="signup-tab" onclick="showSignup()">Sign Up</button>
+                <button id="login-tab" onclick="showLogin()">Login</button>
+            </div>
+
+            <!-- Signup Form -->
+            <div id="signup-form">
+
+                <h2>Create an Account</h2>
+                <p>Get started with DRISHTI</p>
+
+                <form id="signup">
+
+                    <label>Full Name</label>
+                    <input type="text" id="full-name" placeholder="Enter your full name" required>
+
+                    <label>Organisation</label>
+                    <input type="text" id="organisation" placeholder="Enter organisation name" required>
+
+                    <label>Industry</label>
+                    <select id="industry" required>
+                        <option value="">Select Industry</option>
+                        <option value="E-commerce">E-commerce</option>
+                        <option value="FinTech">FinTech</option>
+                        <option value="EdTech">EdTech</option>
+                        <option value="SaaS">SaaS</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label>Work Email</label>
+                    <input type="email" id="signup-email" placeholder="Enter work email" required>
+
+                    <label>Password</label>
+                    <input type="password" id="signup-password" placeholder="Create password" required>
+
+                    <div>
+                        <input type="checkbox" id="terms" required>
+                        <label for="terms">I agree to the Terms and Conditions</label>
+                    </div>
+
+                    <button type="submit">Create Account</button>
+
+                </form>
+            </div>
+
+            <!-- Login Form -->
+            <div id="login-form" style="display: none;">
+
+                <h2>Welcome Back</h2>
+                <p>Login to your DRISHTI account</p>
+
+                <form id="login">
+
+                    <label>Work Email</label>
+                    <input type="email" id="login-email" placeholder="Enter work email" required>
+
+                    <label>Password</label>
+                    <input type="password" id="login-password" placeholder="Enter password" required>
+
+                    <div>
+                        <input type="checkbox" id="remember">
+                        <label for="remember">Remember Me</label>
+                    </div>
+
+                    <button type="submit">Login</button>
+
+                </form>
+
+                <p>Forgot Password?</p>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 DRISHTI. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/signup.js"></script>
+    <script src="js/login.js"></script>
+
+</body>
+</html>
